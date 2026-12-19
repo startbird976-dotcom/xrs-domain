@@ -1,5 +1,5 @@
 // Replace with your deployed Cloudflare Worker URL.
-const XRS_API = "https://REPLACE-WITH-YOUR-WORKER.workers.dev";
+const XRS_API = "https://xrs-api.startbird976.workers.dev";
 const form = document.getElementById("lookup");
 const input = document.getElementById("domain");
 const message = document.getElementById("message");
