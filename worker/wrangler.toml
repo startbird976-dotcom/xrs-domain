@@ -1,0 +1,7 @@
+name = "xrs-registry"
+main = "src/index.js"
+compatibility_date = "2026-12-19"
+
+[[kv_namespaces]]
+binding = "XRS_DOMAINS"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"

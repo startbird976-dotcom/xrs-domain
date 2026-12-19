@@ -1,0 +1,5 @@
+{
+  "domains": [
+    {"name":"zeros.xrs","target":"https://example.com","status":"active","note":"Contoh data; daftarkan domain sebenarnya melalui Admin Console."}
+  ]
+}
